@@ -19,8 +19,6 @@ class TraceableEventWidgetConfig extends AbstractBundleConfig
      * @uses \Spryker\Shared\KernelApp\KernelAppConstants::TENANT_IDENTIFIER
      *
      * @api
-     *
-     * @return string
      */
     public function getTenantIdentifier(): string
     {
@@ -31,8 +29,6 @@ class TraceableEventWidgetConfig extends AbstractBundleConfig
      * @uses \SprykerShop\Shared\ShopApplication\ShopApplicationConstants::ENABLE_APPLICATION_DEBUG
      *
      * @api
-     *
-     * @return bool
      */
     public function isDebugEnabled(): bool
     {

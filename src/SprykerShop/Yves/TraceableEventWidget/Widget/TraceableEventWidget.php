@@ -47,8 +47,6 @@ class TraceableEventWidget extends AbstractWidget
     }
 
     /**
-     * @param string|null $activeAdapter
-     *
      * @return array<string>
      */
     protected function resolveAdapterMolecules(?string $activeAdapter): array
